@@ -1,16 +1,19 @@
 # Matt Skrzypek
 
-**Security Analyst | SOC, Security Operations & Incident Response**
+**Security analyst · SOC operations · Incident response**
 
-Approximately seven years in cybersecurity, with a focus on security operations and incident response. I build practical investigation tools, automate Linux workflows, and develop self-hosted applications through my FatPigeon projects.
+I have about seven years of experience in cybersecurity, focused on security operations and incident response. My personal projects cover email investigations, Linux automation, and self-hosted applications.
 
-| Project | Focus |
+[Résumé](https://resume.skrzypek.ca/) · [Public repositories](https://github.com/mattskrzypek?tab=repositories&type=public)
+
+## Selected projects
+
+| Project | What I use it for |
 | --- | --- |
-| [HomingPigeon](https://github.com/mattskrzypek/HomingPigeon) | Browser-local email-header investigation, delivery traces, and deliberate OSINT lookups. |
-| [Linux workstation automation](https://github.com/mattskrzypek/dotfiles) | Bash/Python configuration management, validation, backups, restoration, and CI. |
-| [Crackers](https://github.com/mattskrzypek/Crackers) | TypeScript FPV inventory, build planning, compatibility checks, and validated backups. |
-| [FatPigeon homelab](https://github.com/mattskrzypek/HomingPigeon/blob/main/docs/homelab.md) | Self-hosting, application deployment, Linux administration, and security design. |
+| [HomingPigeon](https://github.com/mattskrzypek/HomingPigeon) | Investigating email headers, tracing delivery hops, and reviewing reported authentication results in the browser. |
+| [Crackers](https://github.com/mattskrzypek/Crackers) | Tracking FPV parts, planning drone builds, and checking component compatibility. |
+| [The Coop](https://github.com/mattskrzypek/coop-portal-public) | Giving family and friends a front door to the applications in my FatPigeon homelab. |
 
-[Explore my full project portfolio](https://github.com/mattskrzypek/HomingPigeon/blob/main/docs/portfolio.md), including Crackers, Coop, MTG, and FPV/maker projects.
+## Current work
 
-**Current interests:** investigation tooling, practical automation, container security, and AI security.
+I maintain **Portapigeon**, my private Fedora KDE workstation setup, and work on the applications in my homelab. I'm also exploring container security and AI security.
