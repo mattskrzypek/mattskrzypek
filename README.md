@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="assets/avatar.jpg" alt="Matt Skrzypek — Pigeon & Salem" width="140" style="border-radius: 50%;" />
-</p>
-
 # Matt Skrzypek
 
 **Security analyst · SOC operations · Incident response**
